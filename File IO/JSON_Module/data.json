@@ -1,0 +1,10 @@
+{
+  "name": "Sandeep Singh",
+  "subject": ["AI/ML", "Web Development", "python", "OOPS"],
+  "semester": 5,
+  "address": {
+    "city": "Pauri",
+    "state": "Uttarakhand"
+  },
+  "isStudent": true
+}
